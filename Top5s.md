@@ -1,7 +1,7 @@
 ## Content
 
 * [Get Top5](#get-top5) - *GET /top5s/1* - **DONE**
-* [Get Top5 By Category](#get-top5-by-category) - *GET /top5s?category_id=1* - **DONE**
+* [Get Top5 by CategoryId](#get-top5-by-categoryid) - *GET /top5s?category_id=1* - **DONE**
 * [Top5s for Tastemakers](#top5s-for-tastemakers) - *GET /top5s/tastemakers* - **DONE**
 * [Top5s for Tastemakers in Category](#top5s-for-tastemakers-in-category) - *GET /top5s/tastemakers?category_id=1* - **DONE**
 * [Top5s for Friends](#top5s-for-friends) - *GET /top5s/friends* - **DONE**
@@ -75,7 +75,7 @@ _news                | yes      | news for place
 
 
 
-## Get Top5 By Category
+## Get Top5 by CategoryId
 
 I can get only my Top5.
 Required authentication.
