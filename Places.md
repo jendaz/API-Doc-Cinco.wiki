@@ -1,14 +1,15 @@
 ## Content
 
-* [Get place with ID](#get-place-with-id) - *GET /places/1*
-* [Get place with Factual ID](#get-place-with-factual-id) - *GET /places?factual_id=*
+* [Get Place by ID](#get-place-by-id) - *GET /places/1*
+* [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=*
+* [Get Friends by Place](#get-friends-by-place) - *GET /places/4/friends*
 * [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=*
 * [Add High5](#add-high5) - *POST /places/1/high5s*
 * [Remove High5](#remove-high5) - *DELETE /places/1/high5s*
 
 
 
-## Get place with ID
+## Get Place by ID
 
 Required authentication.
 
@@ -47,7 +48,7 @@ lon                  | no       | longitude
 
 
 
-## Get place with Factual ID
+## Get Place by Factual ID
 
 Required authentication.
 
@@ -83,6 +84,57 @@ address              | no       | string address
 lat                  | no       | latitude
 lon                  | no       | longitude
 ...  |
+
+
+
+
+## Get Friends by Place
+
+Required authentication. Enables pagination.
+
+### Request
+
+~~~HTTP
+GET /places/4/friends HTTP/1.1
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+place_id |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true,
+  "result": [
+    {
+      "user_id": 21,
+      "first_name": "Jay",
+      "last_name": "Z",
+      "photo_url": "http://upload.wikimedia.org/wikipedia/commons/9/9c/Jay-Z_@_Shawn_'Jay-Z'_Carter_Foundation_Carnival_(crop_2).jpg",
+      "location_name": "LA",
+      "is_tastemaker": true
+    }
+  ],
+  "total_count": 10
+}
+~~~
+
+Parameter | Optional | More info
+--------- | -------- | ---------
+user_id | no | 
+first_name | no | 
+last_name | no | 
+photo_url | no | 
+location_name | no | 
+is_tastemaker | no | 
+
+
 
 
 
