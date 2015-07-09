@@ -2,7 +2,7 @@
 
 * [Get Place by ID](#get-place-by-id) - *GET /places/1*
 * [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=*
-* [Get Friends by Place](#get-friends-by-place) - *GET /places/4/friends*
+* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends*
 * [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=*
 * [Add High5](#add-high5) - *POST /places/1/high5s*
 * [Remove High5](#remove-high5) - *DELETE /places/1/high5s*
@@ -88,7 +88,7 @@ lon                  | no       | longitude
 
 
 
-## Get Friends by Place
+## Get Friends for Place
 
 Required authentication. Enables pagination.
 
