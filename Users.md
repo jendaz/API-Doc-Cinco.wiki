@@ -87,10 +87,13 @@ HTTP/1.1 200 OK
   "success": true,
   "result": [
     {
-      "user_id": 1,
+      "user_id": 17,
       "first_name": "Jan",
       "last_name": "Zimandl",
-      ...
+      "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1",
+      "location_name": "Prague, Czech Republic",
+      "is_tastemaker": false,
+      "is_friend": true
     }, 
     ...
   ]
@@ -102,8 +105,10 @@ Parameter | Optional | More info
 user_id | no
 first_name | no     
 last_name | no 
-... |  
-
+photo_url | no
+location_name | yes
+is_tastemaker | no
+is_friend | no
 
 
 
