@@ -2,7 +2,7 @@
 
 * [User Profile](#user-profile) - *GET /users/1* - **DONE**
 * [Get Users with Emails](#get-users-with-emails) - *GET /users?emails=jan@cincoapp.com,...* - **DONE**
-* [Top5s for User](#top5s-for-user) - *GET /users/1/top5s*
+* [Top5s for User](#top5s-for-user) - *GET /users/1/top5s* - DONE but todo as last
 * [Add Friendship](#add-friendship) - *POST /users/1/friendships* - **DONE**
 * [Remove Friendship](#remove-friendship) - *DELETE /users/1/friendships* - **DONE**
 
