@@ -1,11 +1,11 @@
 ## Content
 
-* [Get Place by ID](#get-place-by-id) - *GET /places/1*
-* [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=*
-* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends*
-* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=*
-* [Add High5](#add-high5) - *POST /places/1/high5s*
-* [Remove High5](#remove-high5) - *DELETE /places/1/high5s*
+* [Get Place by ID](#get-place-by-id) - *GET /places/1* - **DONE**
+* [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=* - **DONE**
+* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends* - DONE without paging
+* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=* - DONE without db connection
+* [Add High5](#add-high5) - *POST /places/1/high5s* - **DONE**
+* [Remove High5](#remove-high5) - *DELETE /places/1/high5s* - **DONE**
 
 
 
