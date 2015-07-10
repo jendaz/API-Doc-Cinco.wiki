@@ -32,20 +32,47 @@ HTTP/1.1 200 OK
 ~~~JSON
 {
   "success": true,
-  "result": /PLACE_OBJECT/
+  "result": {
+    "place_id": 3,
+    "factual_id": "41fda753-bbab-4003-92de-e2c1b402dda0",
+    "title": "Pizza Next Door",
+    "address": "806 W 8th St",
+    "lat": 34.047447,
+    "lon": -118.260408,
+    "phone": "(213) 622-6595",
+    "email": null,
+    "web": "http://www.pizzanextdoor.com",
+    "trending": 0,
+    "top5_adding": 0,
+    "top5_removing": 0,
+    "todo_adding": 0,
+    "todo_removing": 0,
+    "high5s": 0,
+    "is_high5d": false,
+    "in_todo": true
+  }
 }
 ~~~
 
 Parameter | Optional | More info
 --------- | -------- | ---------
-place_id                   | no
-factual_id           | no
-title                | no     
-address              | no       | string address
-lat                  | no       | latitude
-lon                  | no       | longitude
-... |
-
+place_id | no
+factual_id | no
+title | no     
+address | no       | string address
+lat | no       | latitude
+lon | no       | longitude
+phone | yes
+email | yes
+web | yes
+trending | no
+top5_adding | no
+top5_removing | no
+todo_adding | no
+todo_removing | no
+high5s | no
+is_high5d | no
+in_todo | no
 
 
 ## Get Place by Factual ID
@@ -55,7 +82,7 @@ Required authentication.
 ### Request
 
 ~~~HTTP
-GET /places?factual_id=2b4466d7-df2f-467a-99e6-fdef1f321475 HTTP/1.1
+GET /places?factual_id=41fda753-bbab-4003-92de-e2c1b402dda0 HTTP/1.1
 ~~~
 
 Parameter | Length | Optional | More info
@@ -71,19 +98,47 @@ HTTP/1.1 200 OK
 ~~~JSON
 {
   "success": true,
-  "result": /PLACE_OBJECT/
+  "result": {
+    "place_id": 3,
+    "factual_id": "41fda753-bbab-4003-92de-e2c1b402dda0",
+    "title": "Pizza Next Door",
+    "address": "806 W 8th St",
+    "lat": 34.047447,
+    "lon": -118.260408,
+    "phone": "(213) 622-6595",
+    "email": null,
+    "web": "http://www.pizzanextdoor.com",
+    "trending": 0,
+    "top5_adding": 0,
+    "top5_removing": 0,
+    "todo_adding": 0,
+    "todo_removing": 0,
+    "high5s": 0,
+    "is_high5d": false,
+    "in_todo": true
+  }
 }
 ~~~
 
 Parameter | Optional | More info
 --------- | -------- | ---------
-place_id                   | yes  
-factual_id           | no
-title                | no     
-address              | no       | string address
-lat                  | no       | latitude
-lon                  | no       | longitude
-...  |
+place_id | no
+factual_id | no
+title | no     
+address | no       | string address
+lat | no       | latitude
+lon | no       | longitude
+phone | yes
+email | yes
+web | yes
+trending | no
+top5_adding | no
+top5_removing | no
+todo_adding | no
+todo_removing | no
+high5s | no
+is_high5d | no
+in_todo | no
 
 
 
