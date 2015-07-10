@@ -2,7 +2,7 @@
 
 * [My Profile](#my-profile) - *GET /me* - **DONE**
 * [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
-* [My Top5s](#my-top5s) - *GET /me/top5s* - DONE special category at the end
+* [My Top5s](#my-top5s) - *GET /me/top5s* - DONE but special category at the end
 
 
 
