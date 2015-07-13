@@ -12,6 +12,9 @@
 * [Add Place to Top5](#add-place-to-top5) - *POST /top5s/1/places*
 * [Move Place in Top5](#move-place-in-top5) - *PUT /top5s/1/places/1*
 * [Remove Place from Top5](#remove-place-from-top5) - *DELETE /top5s/1/places/1*
+* [Add Place to Top5 by Category](#add-place-to-top5-by-category) - *POST /top5s/places*
+* [Remove Place from Top5 by Category](#remove-place-from-top5-by-category) - *DELETE /top5s/places?place_id=&category_id=*
+
 
 
 
@@ -600,3 +603,74 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
+
+
+
+
+## Add Place to Top5 by Category
+
+Required authentication.
+
+### Request
+
+~~~HTTP
+POST /top5s/places HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "category_id":1000,
+    "place_id":6
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+category_id |  |  | 
+place_id |  |  | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+## Remove Place from Top5 by Category
+
+Required authentication.
+
+### Request
+
+~~~HTTP
+DELETE /top5s/places?place_id=4&category_id=1000 HTTP/1.1
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+place_id |  | no | 
+category_id |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+
