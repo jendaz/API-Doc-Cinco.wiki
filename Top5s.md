@@ -514,8 +514,7 @@ Content-Type: application/json
 
 ~~~JSON
 {
-  "place_id": 1,
-  "position": 1
+  "place_id": 1
 }
 ~~~
 
@@ -523,7 +522,6 @@ Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 top5_id    |               | no
 place_id   |               | no
-position   |               | yes      | if null add to last free position
 
 ### Response
 
