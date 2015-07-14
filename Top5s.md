@@ -1,5 +1,3 @@
-*All top5s with todo's yet*
-
 ## Content
 
 * [Get Top5](#get-top5) - *GET /top5s/1* - **DONE**
@@ -9,11 +7,15 @@
 * [Top5s for Friends](#top5s-for-friends) - *GET /top5s/friends* - **DONE**
 * [Top5s for Friends in Category](#top5s-for-friends-in-category) - *GET /top5s/friends?category_id=1* - **DONE**
 * [Top5s for Recent Friends Activity](#top5s-for-recent-friends-activity) - *GET /top5s/friends/recent?category_id=1* - DONE without pagination
+* [Add Place to Top5 by Category](#add-place-to-top5-by-category) - *POST /top5s/places* - **DONE**
+* [Update Places in Top5 by Category](#update-places-in-top5-by-category) - *PUT /top5s/places* - **DONE**
+* [Remove Place from Top5 by Category](#remove-place-from-top5-by-category) - *DELETE /top5s/places?place_id=&category_id=* - **DONE**
+
+<!--- 
 * [Add Place to Top5](#add-place-to-top5) - *POST /top5s/1/places*
 * [Move Place in Top5](#move-place-in-top5) - *PUT /top5s/1/places/1*
 * [Remove Place from Top5](#remove-place-from-top5) - *DELETE /top5s/1/places/1*
-* [Add Place to Top5 by Category](#add-place-to-top5-by-category) - *POST /top5s/places*
-* [Remove Place from Top5 by Category](#remove-place-from-top5-by-category) - *DELETE /top5s/places?place_id=&category_id=*
+-->
 
 
 
@@ -21,9 +23,10 @@
 ## Get Top5
 
 I can get only my Top5.
-Required authentication.
 
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /top5s/1 HTTP/1.1
@@ -83,9 +86,10 @@ _news                | yes      | news for place
 ## Get Top5 by CategoryId
 
 I can get only my Top5.
-Required authentication.
 
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /top5s?category_id=1&access_token={{access_token}} HTTP/1.1
@@ -141,9 +145,9 @@ _news                | yes      | news for place
 
 ## Top5s for Tastemakers
 
-Required authentication.
-
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /top5s/tastemakers HTTP/1.1
@@ -213,9 +217,9 @@ action               | yes      | url scheme for action
 
 ## Top5s for Tastemakers in Category
 
-Required authentication. Enables pagination.
-
 ### Request
+
+Required authentication. Enables pagination.
 
 ~~~HTTP
 GET /top5s/tastemakers?category_id=1 HTTP/1.1
@@ -287,9 +291,9 @@ _news                | yes      | news for place
 
 ## Top5s for Friends
 
-Required authentication.
-
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /top5s/friends HTTP/1.1
@@ -358,9 +362,9 @@ action               | yes      | url scheme for action
 
 ## Top5s for Friends in Category
 
-Required authentication. Enables pagination.
-
 ### Request
+
+Required authentication. Enables pagination.
 
 ~~~HTTP
 GET /top5s/friends?category_id=1 HTTP/1.1
@@ -432,9 +436,9 @@ _news                | yes      | news for place
 
 ## Top5s for Recent Friends Activity
 
-Required authentication. Enables pagination.
-
 ### Request
+
+Required authentication. Enables pagination.
 
 ~~~HTTP
 GET /top5s/friends/recent?category_id=1 HTTP/1.1
@@ -503,6 +507,10 @@ _lat, _lon           | no       | location
 _news                | yes      | news for place
 
 
+
+
+
+<!--- 
 
 ## Add Place to Top5
 
@@ -604,14 +612,18 @@ HTTP/1.1 200 OK
 }
 ~~~
 
+-->
+
+
+
 
 
 
 ## Add Place to Top5 by Category
 
-Required authentication.
-
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 POST /top5s/places HTTP/1.1
@@ -644,11 +656,57 @@ HTTP/1.1 200 OK
 
 
 
-## Remove Place from Top5 by Category
 
-Required authentication.
+
+## Update Places in Top5 by Category
 
 ### Request
+
+Required authentication. 
+
+~~~HTTP
+PUT /top5s/places HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "category_id":1000,
+    "place1_id":3,
+    "place2_id":4,
+    "place3_id":6,
+    "place4_id":null,
+    "place5_id":null
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+category_id |  | no | 
+place1_id |  | yes | 
+place2_id |  | yes | 
+place3_id |  | yes | 
+place4_id |  | yes | 
+place5_id |  | yes | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+## Remove Place from Top5 by Category
+
+### Request
+
+Required authentication.
 
 ~~~HTTP
 DELETE /top5s/places?place_id=4&category_id=1000 HTTP/1.1
