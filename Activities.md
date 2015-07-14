@@ -30,7 +30,7 @@ HTTP/1.1 200 OK
   "success": true,
   "result": [
     {
-      "id": 1,
+      "activity_id": 1,
       "date": "2015-06-20T12:00:00Z",
       "type": "PlaceAdded",
       "user": {
