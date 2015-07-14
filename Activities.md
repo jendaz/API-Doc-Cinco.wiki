@@ -63,9 +63,10 @@ additional_value     | yes
 
 
 #### Activity Types
-* PlaceAdded - Someone created a list for category
-* PlaceRemoved - Someone removed a place from list in category
-* ListUpdated - Someone updated a list for category
+* `PlaceAdded` - Someone created a list for category
+* `PlaceRemoved` - Someone removed a place from list in category
+* `ListUpdated` - Someone updated a list for category
+
 <!---
 * 1 - Someone created a list for that category
 * 2 - Someone added a place to their list in this category
@@ -112,6 +113,5 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
-
 
 
