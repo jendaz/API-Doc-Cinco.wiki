@@ -55,7 +55,7 @@ Parameter | Optional | More info
 --------- | -------- | ---------
 id                   | no
 date                 | no     
-type                 | no       [Activity Types](#activity-types)
+type                 | no      | [Activity Types](#activity-types)
 user                 | no
 category_id          | no
 place                | yes      
@@ -96,7 +96,7 @@ Content-Type: application/json
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
-type |  | no
+type |  | no      | [Activity Types](#activity-types)
 category_id |  | no
 place_id |  | yes
 additional_value |  | yes
