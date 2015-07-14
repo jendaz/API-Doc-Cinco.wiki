@@ -4,6 +4,19 @@
 * [Add Activity](#add-activity) - *POST /activities* - **DONE**
 
 
+#### Activity Types
+* `PlaceAdded` - Someone created a list for category
+* `PlaceRemoved` - Someone removed a place from list in category
+* `ListUpdated` - Someone updated a list for category
+
+<!---
+* 1 - Someone created a list for that category
+* 2 - Someone added a place to their list in this category
+* 3 - Someone moved a place up in their list in this category 
+* 4 - Someone moved a place down in their list in this category 
+* 5 - Someone removed a place from their list in this category
+-->
+
 
 ## Get Activities for Category
 
@@ -62,18 +75,9 @@ place                | yes
 additional_value     | yes      
 
 
-#### Activity Types
-* `PlaceAdded` - Someone created a list for category
-* `PlaceRemoved` - Someone removed a place from list in category
-* `ListUpdated` - Someone updated a list for category
 
-<!---
-* 1 - Someone created a list for that category
-* 2 - Someone added a place to their list in this category
-* 3 - Someone moved a place up in their list in this category 
-* 4 - Someone moved a place down in their list in this category 
-* 5 - Someone removed a place from their list in this category
--->
+
+
 
 ## Add Activity
 
