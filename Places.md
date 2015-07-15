@@ -42,6 +42,10 @@ HTTP/1.1 200 OK
     "phone": "(213) 622-6595",
     "email": null,
     "web": "http://www.pizzanextdoor.com",
+    "opening_hours": [
+      "Mon-Fri 10:00 AM-9:00 PM",
+      "Sat 11:00 AM-9:00 PM"
+    ],
     "trending": 0,
     "top5_adding": 0,
     "top5_removing": 0,
@@ -65,6 +69,7 @@ lon | no       | longitude
 phone | yes
 email | yes
 web | yes
+opening_hours | yes | array of strings
 trending | no
 top5_adding | no
 top5_removing | no
@@ -108,6 +113,10 @@ HTTP/1.1 200 OK
     "phone": "(213) 622-6595",
     "email": null,
     "web": "http://www.pizzanextdoor.com",
+    "opening_hours": [
+      "Mon-Fri 10:00 AM-9:00 PM",
+      "Sat 11:00 AM-9:00 PM"
+    ],
     "trending": 0,
     "top5_adding": 0,
     "top5_removing": 0,
@@ -131,6 +140,7 @@ lon | no       | longitude
 phone | yes
 email | yes
 web | yes
+opening_hours | yes | array of strings
 trending | no
 top5_adding | no
 top5_removing | no
