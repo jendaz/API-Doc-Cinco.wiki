@@ -632,15 +632,17 @@ Content-Type: application/json
 
 ~~~JSON
 {
-    "category_id":1000,
-    "place_id":6
+  "category_id": 1000,
+  "place_id": 6,
+  "factual_id": "71dc250b-1a23-422b-a2b6-5512f546d182"
 }
 ~~~
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
-category_id |  |  | 
-place_id |  |  | 
+category_id |  | no | 
+place_id |  | no | optional if factual_id is set
+factual_id  |  | no | optional if place_id is set
 
 ### Response
 
