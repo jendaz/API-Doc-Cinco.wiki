@@ -50,7 +50,8 @@ HTTP/1.1 200 OK
         "user_id": 1,
         "first_name": "John",
         "last_name": "Doe",
-        "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1"
+        "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1",
+        "is_tastemaker": false
       },
       "category_id": 1,
       "place": {
@@ -69,10 +70,10 @@ Parameter | Optional | More info
 id                   | no
 date                 | no     
 type                 | no      | [Activity Types](#activity-types)
-user                 | no
+user                 | no | object
 category_id          | no
 place                | yes      | object
-additional_value     | yes      | as a string
+additional_value     | yes      | string
 
 
 
