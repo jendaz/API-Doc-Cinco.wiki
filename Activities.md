@@ -71,8 +71,8 @@ date                 | no
 type                 | no      | [Activity Types](#activity-types)
 user                 | no
 category_id          | no
-place                | yes      
-additional_value     | yes      
+place                | yes      | object
+additional_value     | yes      | as a string
 
 
 
@@ -104,7 +104,7 @@ Parameter | Length | Optional | More info
 type |  | no      | [Activity Types](#activity-types)
 category_id |  | no
 place_id |  | yes
-additional_value |  | yes
+additional_value |  | yes | string
 
 ### Response
 
