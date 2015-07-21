@@ -52,7 +52,7 @@ HTTP/1.1 200 OK
     "todo_adding": 0,
     "todo_removing": 0,
     "high5s": 0,
-    "tastemakers": 0,
+    "tastemakers_lists": 0,
     "is_high5d": false,
     "in_todo": true
   }
@@ -77,7 +77,7 @@ top5_removing | no
 todo_adding | no
 todo_removing | no
 high5s | no
-tastemakers | no | number of tastemakers who has this place in their top5
+tastemakers_lists | no | number of tastemakers who has this place in their top5
 is_high5d | no
 in_todo | no
 
@@ -125,7 +125,7 @@ HTTP/1.1 200 OK
     "todo_adding": 0,
     "todo_removing": 0,
     "high5s": 0,
-    "tastemakers": 0,
+    "tastemakers_lists": 0,
     "is_high5d": false,
     "in_todo": true
   }
@@ -150,7 +150,7 @@ top5_removing | no
 todo_adding | no
 todo_removing | no
 high5s | no
-tastemakers | no | number of tastemakers who has this place in their top5
+tastemakers_lists | no | number of tastemakers who has this place in their top5
 is_high5d | no
 in_todo | no
 
@@ -316,6 +316,5 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
-
 
 
