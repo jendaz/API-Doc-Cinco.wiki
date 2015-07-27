@@ -2,9 +2,9 @@
 
 * [My Profile](#my-profile) - *GET /me* - **DONE**
 * [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
-* [My Top5s](#my-top5s) - *GET /me/top5s* - DONE but special category at the end
-* [Set Twitter Account](#set-twitter-account) - *POST /me/twitter*
-* [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter*
+* [My Top5s](#my-top5s) - *GET /me/top5s* - **DONE**
+* [Set Twitter Account](#set-twitter-account) - *POST /me/twitter* - **DONE**
+* [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter* - **DONE**
 
 
 
