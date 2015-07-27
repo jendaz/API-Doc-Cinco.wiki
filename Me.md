@@ -3,7 +3,8 @@
 * [My Profile](#my-profile) - *GET /me* - **DONE**
 * [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
 * [My Top5s](#my-top5s) - *GET /me/top5s* - DONE but special category at the end
-
+* [Set Twitter Account](#set-twitter-account) - *POST /me/twitter*
+* [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter*
 
 
 
@@ -167,6 +168,71 @@ _place_id | no       |
 _title | no       | place title
 _lat, _lon | no       | location
 _news | yes      | news for place
+
+
+
+
+
+## Set Twitter Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+POST /me/twitter HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "twitter_name": "name",
+    "twitter_token": "tok",
+    "twitter_token_secret": "token secret"
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+twitter_name |  | no | 
+twitter_token |  | no | 
+twitter_token_secret |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+## Delete Twitter Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+DELETE /me/twitter HTTP/1.1
+~~~
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
 
 
 
