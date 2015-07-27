@@ -7,9 +7,9 @@
 
 ## My Settings
 
-Required authentication.
-
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /settings HTTP/1.1
