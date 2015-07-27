@@ -62,9 +62,9 @@ Content-Type: application/json
 {
   "notify_friends_activity": true,
   "notify_top5_updates": true,
-  "notify_marketing": true,
-  "autoshare_twitter": true,
-  "autoshare_facebook": true
+  "notify_marketing": false,
+  "autoshare_twitter": null,
+  "autoshare_facebook": null
 }
 ~~~
 
