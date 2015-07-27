@@ -47,9 +47,11 @@ autoshare_facebook      | no
 
 ## Update Settings
 
-Required authentication.
+It will update only not null parameters.
 
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 PUT /settings HTTP/1.1
@@ -68,11 +70,11 @@ Content-Type: application/json
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
-notify_friends_activity |  | no | 
-notify_top5_updates |  | no | 
-notify_marketing |  | no | 
-autoshare_twitter |  | no | 
-autoshare_facebook |  | no | 
+notify_friends_activity |  | yes | 
+notify_top5_updates |  | yes | 
+notify_marketing |  | yes | 
+autoshare_twitter |  | yes | 
+autoshare_facebook |  | yes | 
 
 ### Response
 
