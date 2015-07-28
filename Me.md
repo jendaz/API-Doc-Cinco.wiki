@@ -2,6 +2,8 @@
 
 * [My Profile](#my-profile) - *GET /me* - **DONE**
 * [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
+* [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends*
+* [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends*
 * [My Top5s](#my-top5s) - *GET /me/top5s* - **DONE**
 * [Set Twitter Account](#set-twitter-account) - *POST /me/twitter* - **DONE**
 * [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter* - **DONE**
@@ -109,6 +111,108 @@ photo_url | no
 location_name | no
 is_tastemaker | no
 is_friend | no
+
+
+
+
+## My Facebook Friends
+
+### Request
+
+Enables pagination. Required authentication. 
+
+~~~HTTP
+GET /me/facebook-friends HTTP/1.1
+~~~
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true,
+  "total_count": 10,
+  "result": [
+    {
+      "user_id": 17,
+      "first_name": "Jan",
+      "last_name": "Zimandl",
+      "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1",
+      "location_name": "Prague, Czech Republic",
+      "is_tastemaker": false,
+      "is_friend": true
+    }, 
+    ...
+  ]
+}
+~~~
+
+Parameter | Optional | More info
+--------- | -------- | ---------
+user_id | no
+first_name | no     
+last_name | no 
+photo_url | no
+location_name | no
+is_tastemaker | no
+is_friend | no
+
+
+
+
+
+## My Twitter Friends
+
+### Request
+
+Enables pagination. Required authentication. 
+
+~~~HTTP
+GET /me/twitter-friends HTTP/1.1
+~~~
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true,
+  "total_count": 10,
+  "result": [
+    {
+      "user_id": 17,
+      "first_name": "Jan",
+      "last_name": "Zimandl",
+      "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1",
+      "location_name": "Prague, Czech Republic",
+      "is_tastemaker": false,
+      "is_friend": true
+    }, 
+    ...
+  ]
+}
+~~~
+
+Parameter | Optional | More info
+--------- | -------- | ---------
+user_id | no
+first_name | no     
+last_name | no 
+photo_url | no
+location_name | no
+is_tastemaker | no
+is_friend | no
+
+
+
+
+
 
 
 
@@ -233,6 +337,5 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
-
 
 
