@@ -1,7 +1,9 @@
 ## Content
 
 * [User Profile](#user-profile) - *GET /users/1* - **DONE**
-* [Get Users with Emails](#get-users-with-emails) - *GET /users?emails=jan@cincoapp.com,...* - **DONE**
+* [Get Users by Emails](#get-users-by-emails-facebook-ids-twitter-ids) - *GET /users?emails=jan@cincoapp.com,...* - **DONE**
+* [Get Users by Facebook Ids](#get-users-by-emails-facebook-ids-twitter-ids) - *GET /users?fb_ids=234632423,...* - **DONE**
+* [Get Users by Twitter Ids](#get-users-by-emails-facebook-ids-twitter-ids) - *GET /users?tw_ids=123432,...* - **DONE**
 * [Top5s for User](#top5s-for-user) - *GET /users/1/top5s* - DONE but todo as last
 * [User's Friends](#users-friends) - *GET /users/1/friends*
 * [Add Friendship](#add-friendship) - *POST /users/1/friendships* - **DONE**
@@ -63,7 +65,7 @@ lists | no
 
 
 
-## Get Users with Emails
+## Get Users by Emails, Facebook Ids, Twitter Ids
 
 Required authentication. Enables pagination.
 
@@ -71,11 +73,15 @@ Required authentication. Enables pagination.
 
 ~~~HTTP
 GET /users?emails=jan@cincoapp.com,evan@cincoapp.com,bruce@cincoapp.com HTTP/1.1
+GET /users?fb_ids=3246234513245,3425234653245,2352345234 HTTP/1.1
+GET /users?tw_ids=2153415,1235343,12435212 HTTP/1.1
 ~~~
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 emails    |  | no       | list of emails separated by commas
+fb_ids    |  | no       | list of Facebook Ids separated by commas
+tw_ids    |  | no       | list of Twitter Ids separated by commas
 
 ### Response
 
