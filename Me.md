@@ -117,6 +117,8 @@ is_friend | no
 
 ## My Facebook Friends
 
+Get other Cinco users than me who are my Facebook friends and are not my Cinco friends
+
 ### Request
 
 Enables pagination. Required authentication. 
@@ -165,6 +167,8 @@ is_friend | no
 
 
 ## My Twitter Friends
+
+Get other Cinco users than me who are my Twitter friends and are not my Cinco friends
 
 ### Request
 
