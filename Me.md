@@ -2,8 +2,8 @@
 
 * [My Profile](#my-profile) - *GET /me* - **DONE**
 * [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
-* [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends*
-* [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends*
+* [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends* - **DONE**
+* [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends* - **DONE**
 * [My Top5s](#my-top5s) - *GET /me/top5s* - **DONE**
 * [Set Twitter Account](#set-twitter-account) - *POST /me/twitter* - **DONE**
 * [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter* - **DONE**
