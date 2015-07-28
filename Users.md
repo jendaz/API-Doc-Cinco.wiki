@@ -67,9 +67,11 @@ lists | no
 
 ## Get Users by Emails, Facebook Ids, Twitter Ids
 
-Required authentication. Enables pagination.
+Get other Cinco users than me who have (email | Twitter ID | Facebook ID) in list of (emails | TW Ids | FB Ids) and are not my Cinco friends
 
 ### Request
+
+Required authentication. Enables pagination.
 
 ~~~HTTP
 GET /users?emails=jan@cincoapp.com,evan@cincoapp.com,bruce@cincoapp.com HTTP/1.1
