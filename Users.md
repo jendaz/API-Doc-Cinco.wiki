@@ -7,6 +7,7 @@
 * [Top5s for User](#top5s-for-user) - *GET /users/1/top5s* - DONE but todo as last
 * [User's Friends](#users-friends) - *GET /users/1/friends*
 * [Add Friendship](#add-friendship) - *POST /users/1/friendships* - **DONE**
+* [Add More Friendships](#add-more-friendships) - *POST /users/friendships* - **DONE**
 * [Remove Friendship](#remove-friendship) - *DELETE /users/1/friendships* - **DONE**
 
 
@@ -252,9 +253,10 @@ is_friend | no
 ## Add Friendship
 
 Follow another user as a friend.
-Required authentication.
 
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 POST /users/1/friendships HTTP/1.1
@@ -276,6 +278,44 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
+
+
+
+
+## Add Friendship
+
+Follow another users as a friends.
+
+### Request
+
+Required authentication.
+
+~~~HTTP
+POST /users/friendships HTTP/1.1
+~~~
+
+~~~JSON
+{
+    "user_ids": "16,30,25,20,17"
+}
+~~~
+
+Parameter  | Length        | Optional | More info
+---------- | ------------- | -------- | ---------
+user_ids   |               | no | ids separated by commas
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
 
 
 
