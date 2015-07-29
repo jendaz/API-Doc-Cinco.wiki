@@ -5,7 +5,7 @@
 * [Get Users by Facebook Ids](#get-users-by-emails-facebook-ids-twitter-ids) - *GET /users?fb_ids=234632423,...* - **DONE**
 * [Get Users by Twitter Ids](#get-users-by-emails-facebook-ids-twitter-ids) - *GET /users?tw_ids=123432,...* - **DONE**
 * [Top5s for User](#top5s-for-user) - *GET /users/1/top5s* - DONE but todo as last
-* [User's Friends](#users-friends) - *GET /users/1/friends*
+* [User's Friends](#users-friends) - *GET /users/1/friends* - **DONE**
 * [Add Friendship](#add-friendship) - *POST /users/1/friendships* - **DONE**
 * [Add More Friendships](#add-more-friendships) - *POST /users/friendships* - **DONE**
 * [Remove Friendship](#remove-friendship) - *DELETE /users/1/friendships* - **DONE**
