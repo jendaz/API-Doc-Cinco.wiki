@@ -13,9 +13,9 @@
 
 ## User Profile
 
-Required authentication.
-
 ### Request
+
+Required authentication.
 
 ~~~HTTP
 GET /users/1 HTTP/1.1
@@ -124,9 +124,10 @@ is_friend | no
 
 ## Top5s for User
 
+### Request
+
 Required authentication.
 
-### Request
 
 ~~~HTTP
 GET /users/1/top5s HTTP/1.1
@@ -199,9 +200,10 @@ _news | yes      | news for place
 
 ## User's Friends
 
+### Request
+
 Required authentication. Enables pagination.
 
-### Request
 
 ~~~HTTP
 GET /users/1/friends HTTP/1.1
@@ -321,9 +323,10 @@ HTTP/1.1 200 OK
 
 ## Remove Friendship
 
+### Request
+
 Required authentication.
 
-### Request
 
 ~~~HTTP
 DELETE /users/1/friendships HTTP/1.1
