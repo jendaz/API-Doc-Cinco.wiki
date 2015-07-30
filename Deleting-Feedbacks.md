@@ -1,12 +1,12 @@
 ## Content
 
-* [Add Feedback](#add-feedback) - *POST /deleting-feedbacks*
+* [Add Feedback](#add-feedback) - *POST /deleting-feedbacks* - **DONE**
 
 
 #### Deleting Feedbacks Reasons
-* `UnhappyWithQuality` - Someone created a list for category
-* `UnhappyWithService` - Someone removed a place from list in category
-* `FoundBetter` - Someone updated a list for category
+* `UnhappyWithQuality` - Unhappy With The Quality
+* `UnhappyWithService` - Unhappy With The Service
+* `FoundBetter` - Found Something Better
 
 
 ## Add Feedback
