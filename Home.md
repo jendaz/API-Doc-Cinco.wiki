@@ -10,4 +10,4 @@
 * [[Categories]]
 * [[Top5s]]
 * [[Activities]]
-* [[Feedbacks]]
+* [[Deleting Feedbacks]]
