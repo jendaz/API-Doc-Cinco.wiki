@@ -23,7 +23,7 @@ Content-Type: application/json
 {
   "place_id": 1,
   "top5_id": 1,
-  "reason": "UnhappyWithQuality",
+  "reasons": "UnhappyWithQuality,UnhappyWithService",
   "note": "The place became awful"
 }
 ~~~
@@ -32,7 +32,7 @@ Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 place_id |  | no | 
 top5_id |  | no | 
-reason |  | no | [Deleting Feedbacks Reasons](#deleting-feedbacks-reasons)
+reasons |  | no | [Deleting Feedbacks Reasons](#deleting-feedbacks-reasons) separated by commas
 note |  | yes | 
 
 ### Response
