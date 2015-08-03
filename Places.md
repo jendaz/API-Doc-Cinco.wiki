@@ -71,7 +71,7 @@ phone | yes
 email | yes
 web | yes
 opening_hours | yes | array of strings
-trending | no
+trending | no | -1 = decline, 0 = steady, 1 = growth
 top5_adding | no
 top5_removing | no
 todo_adding | no
