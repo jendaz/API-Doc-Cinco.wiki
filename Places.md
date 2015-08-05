@@ -3,7 +3,7 @@
 * [Get Place by ID](#get-place-by-id) - *GET /places/1* - **DONE**
 * [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=* - **DONE**
 * [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends* - DONE without paging
-* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=* - **DONE**
+* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=* - **DONE**
 * [Add High5](#add-high5) - *POST /places/1/high5s* - **DONE**
 * [Remove High5](#remove-high5) - *DELETE /places/1/high5s* - **DONE**
 
@@ -214,7 +214,7 @@ Required authentication. Enables pagination.
 ### Request
 
 ~~~HTTP
-GET /places/search?q=pizza&lat=34.098117&lng=-118.32764&category_ids=1,2,3 HTTP/1.1
+GET /places/search?q=pizza&lat=34.098117&lng=-118.32764&category_ids=1,2,3&locality=LA HTTP/1.1
 ~~~
 
 Parameter | Length | Optional | More info
@@ -222,6 +222,7 @@ Parameter | Length | Optional | More info
 q |  | yes      | search term - all places without term
 lat, lon |  | yes      | location latitude and longitude - search is ordered by distance
 category_ids |  | yes      | category filter - no filter without ids
+locality | | yes | locality values: LA, NYC, PHL, NJ - filter is working if there is no lat & lon
 
 
 ### Response
