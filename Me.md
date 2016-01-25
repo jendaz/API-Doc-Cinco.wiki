@@ -1,18 +1,18 @@
 ## Content
 
-* [My Profile](#my-profile) - *GET /me* - **DONE**
-* [Search Friends](#search-friends) - *GET /me/friends?q=jan* - DONE without pagination
-* [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends* - **DONE**
-* [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends* - **DONE**
-* [My Top5s](#my-top5s) - *GET /me/top5s* - **DONE**
-* [Add Twitter Account](#add-twitter-account) - *POST /me/twitter* - **DONE**
-* [Update Twitter Account](#update-twitter-account) - *PUT /me/twitter* - **DONE**
-* [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter* - **DONE**
-* [Add Facebook Account](#add-facebook-account) - *POST /me/facebook* - **DONE**
-* [Update Facebook Account](#update-facebook-account) - *PUT /me/facebook* - **DONE**
-* [Delete Facebook Account](#delete-facebook-account) - *DELETE /me/facebook* - **DONE**
-* [Update Locality](#update-locality) - *PUT /me/locality* - **DONE**
-* [Upload Profile Picture](#upload-profile-picture) - *POST /me/picture* - **DONE**
+* [My Profile](#my-profile) - *GET /me*
+* [Search Friends](#search-friends) - *GET /me/friends?q=jan*
+* [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends*
+* [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends*
+* [My Top5s](#my-top5s) - *GET /me/top5s*
+* [Add Twitter Account](#add-twitter-account) - *POST /me/twitter*
+* [Update Twitter Account](#update-twitter-account) - *PUT /me/twitter*
+* [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter*
+* [Add Facebook Account](#add-facebook-account) - *POST /me/facebook*
+* [Update Facebook Account](#update-facebook-account) - *PUT /me/facebook*
+* [Delete Facebook Account](#delete-facebook-account) - *DELETE /me/facebook*
+* [Update Locality](#update-locality) - *PUT /me/locality*
+* [Upload Profile Picture](#upload-profile-picture) - *POST /me/picture*
 
 
 ## My Profile
