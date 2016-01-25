@@ -12,7 +12,7 @@
 * [Update Facebook Account](#update-facebook-account) - *PUT /me/facebook* - **DONE**
 * [Delete Facebook Account](#delete-facebook-account) - *DELETE /me/facebook* - **DONE**
 * [Update Locality](#update-locality) - *PUT /me/locality* - **DONE**
-* [Upload Profile Picture](#update-profile-picture) - *POST /me/picture* - **DONE**
+* [Upload Profile Picture](#upload-profile-picture) - *POST /me/picture* - **DONE**
 
 
 ## My Profile
