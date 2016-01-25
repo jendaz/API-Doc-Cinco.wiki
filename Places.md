@@ -357,6 +357,7 @@ HTTP/1.1 200 OK
 ~~~JSON
 {
   "success": true,
+  "total_count": 10,
   "result": [
     {
       "user_id": 21,
@@ -365,9 +366,9 @@ HTTP/1.1 200 OK
       "photo_url": "http://upload.wikimedia.org/wikipedia/commons/9/9c/Jay-Z_@_Shawn_'Jay-Z'_Carter_Foundation_Carnival_(crop_2).jpg",
       "location_name": "LA",
       "is_tastemaker": true
-    }
-  ],
-  "total_count": 10
+    },
+    ...
+  ]
 }
 ~~~
 
@@ -376,8 +377,8 @@ Parameter | Optional | More info
 user_id | no | 
 first_name | no | 
 last_name | no | 
-photo_url | no | 
-location_name | no | 
+photo_url | yes | 
+location_name | yes | 
 is_tastemaker | no | 
 
 
@@ -442,5 +443,4 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
-
 
