@@ -1,21 +1,13 @@
 ## Content
 
-* [Get Activities for Category](#get-activities-for-category) - *GET /activities?category_id=* - **DONE**
-* [Add Activity](#add-activity) - *POST /activities* - **DONE**
+* [Get Activities for Category](#get-activities-for-category) - *GET /activities?category_id=*
+* [Add Activity](#add-activity) - *POST /activities*
 
 
 #### Activity Types
 * `PlaceAdded` - Someone created a list for category
 * `PlaceRemoved` - Someone removed a place from list in category
 * `Top5Updated` - Someone updated a list for category
-
-<!---
-* 1 - Someone created a list for that category
-* 2 - Someone added a place to their list in this category
-* 3 - Someone moved a place up in their list in this category 
-* 4 - Someone moved a place down in their list in this category 
-* 5 - Someone removed a place from their list in this category
--->
 
 
 ## Get Activities for Category
