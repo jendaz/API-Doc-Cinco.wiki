@@ -507,5 +507,77 @@ HTTP/1.1 200 OK
 
 
 
+## Update Locality
 
+### Request
+
+Required authentication. 
+
+~~~HTTP
+PUT /me/locality HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "postal_code": "90210",
+    "locality": "Beverly Hills",
+    "province": "Los Angeles",
+    "state": "California",
+    "state_code": "CA"
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+postal_code |  | no | zip code
+locality |  | no | city name
+province |  | no | county or province name
+state |  | no | state name
+state_code |  | no | 2 letter US state code
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+
+
+## Upload Profile Picture
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+POST /me/picture HTTP/1.1
+~~~
+
+Multipart image POST parameter
+
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+image |  | no | multipart file
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
 
