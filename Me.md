@@ -5,9 +5,14 @@
 * [My Facebook Friends](#my-facebook-friends) - *GET /me/facebook-friends* - **DONE**
 * [My Twitter Friends](#my-twitter-friends) - *GET /me/twitter-friends* - **DONE**
 * [My Top5s](#my-top5s) - *GET /me/top5s* - **DONE**
-* [Set Twitter Account](#set-twitter-account) - *POST /me/twitter* - **DONE**
+* [Add Twitter Account](#add-twitter-account) - *POST /me/twitter* - **DONE**
+* [Update Twitter Account](#update-twitter-account) - *PUT /me/twitter* - **DONE**
 * [Delete Twitter Account](#delete-twitter-account) - *DELETE /me/twitter* - **DONE**
-
+* [Add Facebook Account](#add-facebook-account) - *POST /me/facebook* - **DONE**
+* [Update Facebook Account](#update-facebook-account) - *PUT /me/facebook* - **DONE**
+* [Delete Facebook Account](#delete-facebook-account) - *DELETE /me/facebook* - **DONE**
+* [Update Locality](#update-locality) - *PUT /me/locality* - **DONE**
+* [Upload Profile Picture](#update-profile-picture) - *POST /me/picture* - **DONE**
 
 
 ## My Profile
@@ -86,7 +91,7 @@ lists | no
 
 ## Search Friends
 
-Required authentication. Enables pagination.
+Required authentication.
 
 ### Request
 
@@ -128,8 +133,8 @@ Parameter | Optional | More info
 user_id | no
 first_name | no     
 last_name | no 
-photo_url | no
-location_name | no
+photo_url | yes
+location_name | yes
 is_tastemaker | no
 is_friend | no
 
@@ -142,7 +147,7 @@ Get other Cinco users than me who are my Facebook friends and are not my Cinco f
 
 ### Request
 
-Enables pagination. Required authentication. 
+Required authentication. 
 
 ~~~HTTP
 GET /me/facebook-friends HTTP/1.1
@@ -178,8 +183,8 @@ Parameter | Optional | More info
 user_id | no
 first_name | no     
 last_name | no 
-photo_url | no
-location_name | no
+photo_url | yes
+location_name | yes
 is_tastemaker | no
 is_friend | no
 
@@ -229,8 +234,8 @@ Parameter | Optional | More info
 user_id | no
 first_name | no     
 last_name | no 
-photo_url | no
-location_name | no
+photo_url | yes
+location_name | yes
 is_tastemaker | no
 is_friend | no
 
@@ -262,7 +267,6 @@ HTTP/1.1 200 OK
   "success": true,
   "result": [
     {
-      "top5_id": 1,
       "category_id": 1,
       "last_activity_date": "2015-06-10T10:23:52Z",
       "places": [
@@ -289,7 +293,6 @@ HTTP/1.1 200 OK
 
 Parameter | Optional | More info
 --------- | -------- | ---------
-top5_id | no
 category_id | no
 last_activity_date | no       
 places | no       | list of places
@@ -302,7 +305,7 @@ _news | yes      | news for place
 
 
 
-## Set Twitter Account
+## Add Twitter Account
 
 ### Request
 
@@ -315,6 +318,43 @@ Content-Type: application/json
 
 ~~~JSON
 {
+    "twitter_token": "tok",
+    "twitter_token_secret": "token secret"
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+twitter_token |  | no | 
+twitter_token_secret |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+## Update Twitter Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+PUT /me/twitter HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "twitter_id": "283425235",
     "twitter_name": "name",
     "twitter_token": "tok",
     "twitter_token_secret": "token secret"
@@ -323,6 +363,7 @@ Content-Type: application/json
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
+twitter_id |  | no | 
 twitter_name |  | no | 
 twitter_token |  | no | 
 twitter_token_secret |  | no | 
@@ -362,5 +403,109 @@ HTTP/1.1 200 OK
   "success": true
 }
 ~~~
+
+
+
+
+
+
+## Add Facebook Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+POST /me/facebook HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "facebook_token": "tok"
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+facebook_token |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+## Update Facebook Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+PUT /me/facebook HTTP/1.1
+Content-Type: application/json
+~~~
+
+~~~JSON
+{
+    "facebook_id": "283425235",
+    "facebook_name": "name",
+    "facebook_token": "tok"
+}
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+facebook_id |  | no | 
+facebook_name |  | no | 
+facebook_token |  | no | 
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+## Delete Facebook Account
+
+### Request
+
+Required authentication. 
+
+~~~HTTP
+DELETE /me/facebook HTTP/1.1
+~~~
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true
+}
+~~~
+
+
+
+
 
 
