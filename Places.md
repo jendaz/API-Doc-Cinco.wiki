@@ -3,8 +3,8 @@
 * [Get Place by ID](#get-place-by-id) - *GET /places/1*
 * [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=*
 * [Top5Hottest](#top5hottest) - *GET /places/top5hottest*
-* [Search Predict](#search-predict) - *GET /places/search/predict?q=&lat=&lng=&category_ids=&locality=*
-* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=*
+* [Search Predict](#search-predict) - *GET /places/search/predict?q=&lat=&lng=&category_ids=&locality=&province=&state_code=*
+* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=&province=&state_code=*
 * [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends*
 * [Add High5](#add-high5) - *POST /places/1/high5s*
 * [Remove High5](#remove-high5) - *DELETE /places/1/high5s*
