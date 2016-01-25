@@ -336,7 +336,7 @@ friends_lists | yes
 
 ## Get Friends for Place
 
-Required authentication. Enables pagination.
+Required authentication.
 
 ### Request
 
