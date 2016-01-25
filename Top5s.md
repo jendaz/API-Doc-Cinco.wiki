@@ -1,84 +1,15 @@
 ## Content
 
-* [Get Top5](#get-top5) - *GET /top5s/1* - **DONE**
-* [Get Top5 by CategoryId](#get-top5-by-categoryid) - *GET /top5s?category_id=1* - **DONE**
-* [Top5s for Tastemakers](#top5s-for-tastemakers) - *GET /top5s/tastemakers* - **DONE**
-* [Top5s for Tastemakers in Category](#top5s-for-tastemakers-in-category) - *GET /top5s/tastemakers?category_id=1* - **DONE**
-* [Top5s for Friends](#top5s-for-friends) - *GET /top5s/friends* - **DONE**
-* [Top5s for Friends in Category](#top5s-for-friends-in-category) - *GET /top5s/friends?category_id=1* - **DONE**
-* [Top5s for Recent Friends Activity](#top5s-for-recent-friends-activity) - *GET /top5s/friends/recent?category_id=1* - DONE without pagination
-* [Add Place to Top5 by Category](#add-place-to-top5-by-category) - *POST /top5s/places* - **DONE**
-* [Update Places in Top5 by Category](#update-places-in-top5-by-category) - *PUT /top5s/places* - **DONE**
-* [Remove Place from Top5 by Category](#remove-place-from-top5-by-category) - *DELETE /top5s/places?place_id=&category_id=* - **DONE**
+* [Get Top5 by CategoryId](#get-top5-by-categoryid) - *GET /top5s?category_id=1*
+* [Top5s for Tastemakers](#top5s-for-tastemakers) - *GET /top5s/tastemakers*
+* [Top5s for Tastemakers in Category](#top5s-for-tastemakers-in-category) - *GET /top5s/tastemakers?category_id=1*
+* [Top5s for Friends](#top5s-for-friends) - *GET /top5s/friends*
+* [Top5s for Friends in Category](#top5s-for-friends-in-category) - *GET /top5s/friends?category_id=1*
+* [Top5s for Recent Friends Activity](#top5s-for-recent-friends-activity) - *GET /top5s/friends/recent?category_id=1*
+* [Add Place to Top5 by Category](#add-place-to-top5-by-category) - *POST /top5s/places*
+* [Update Places in Top5 by Category](#update-places-in-top5-by-category) - *PUT /top5s/places*
+* [Remove Place from Top5 by Category](#remove-place-from-top5-by-category) - *DELETE /top5s/places?place_id=&category_id=*
 
-<!--- 
-* [Add Place to Top5](#add-place-to-top5) - *POST /top5s/1/places*
-* [Move Place in Top5](#move-place-in-top5) - *PUT /top5s/1/places/1*
-* [Remove Place from Top5](#remove-place-from-top5) - *DELETE /top5s/1/places/1*
--->
-
-
-
-
-## Get Top5
-
-I can get only my Top5.
-
-### Request
-
-Required authentication.
-
-~~~HTTP
-GET /top5s/1 HTTP/1.1
-~~~
-
-Parameter            | Optional | More info
--------------------- | -------- | ---------
-top5_id              | no       |
-
-
-### Response
-
-~~~HTTP
-HTTP/1.1 200 OK
-~~~
-
-~~~JSON
-{
-  "success": true,
-  "result": {
-    "top5_id": 1,
-    "category_id": 1,
-    "places": [
-      {
-        "place_id": 1,
-        "title": "Canter's Deli",
-        "lat": 14.1234,
-        "lon": 50.213,
-        "news": true
-      },
-      {
-        "place_id": 2,
-        "title": "Joe's Pizza",
-        "lat": 14.1234,
-        "lon": 50.213,
-        "news": false
-      }
-    ]
-  }
-}
-~~~
-
-Parameter | Optional | More info
---------- | -------- | ---------
-top5_id              | no
-category_id          | no
-last_activity_date   | no       
-places               | no       | list of places
-_place_id            | no       | 
-_title               | no       | place title
-_lat, _lon           | no       | location
-_news                | yes      | news for place
 
 
 
@@ -95,9 +26,9 @@ Required authentication.
 GET /top5s?category_id=1&access_token={{access_token}} HTTP/1.1
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | no | 
+Parameter   | Length | Optional | More info
+----------- | -------| -------- | ---------
+category_id |        | no       | 
 
 ### Response
 
@@ -109,7 +40,6 @@ HTTP/1.1 200 OK
 {
   "success": true,
   "result": {
-    "top5_id": 1,
     "category_id": 1,
     "places": [
       {
@@ -131,16 +61,17 @@ HTTP/1.1 200 OK
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
-top5_id              | no
+Parameter            | Optional | More info
+-------------------- | -------- | ---------
 category_id          | no
-last_activity_date   | no       
 places               | no       | list of places
 _place_id            | no       | 
 _title               | no       | place title
 _lat, _lon           | no       | location
 _news                | yes      | news for place
+
+
+
 
 
 ## Top5s for Tastemakers
@@ -184,16 +115,12 @@ HTTP/1.1 200 OK
         }
       ]
     },
-    {
-      "text": "What is your favorite Burger",
-      "action": "cincoapp://profile-detail/1"
-    },
     ...
   ]
 }
 ~~~
 
-#### Top5s
+
 Parameter            | Optional | More info
 -------------------- | -------- | ---------
 category_id          | no
@@ -204,12 +131,6 @@ _place_id            | no       |
 _title               | no       | place title
 _lat, _lon           | no       | location
 _news                | yes      | news for place
-
-#### Actions
-Parameter            | Optional | More info
--------------------- | -------- | ---------
-text                 | no
-action               | yes      | url scheme for action 
 
 
 
@@ -225,9 +146,9 @@ Required authentication. Enables pagination.
 GET /top5s/tastemakers?category_id=1 HTTP/1.1
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | no | 
+Parameter   | Length | Optional | More info
+----------- | -------| -------- | ---------
+category_id |        | no       | 
 
 ### Response
 
@@ -242,9 +163,10 @@ HTTP/1.1 200 OK
     {
       "category_id": 1,
       "user": {
-        "user_id": 1,
-        "name": "Jan Zimandl",
-        "picture": "http://image.jpg",
+        "user_id": 16,
+        "first_name": "Jenda",
+        "last_name": "Zimandl",
+        "photo_url": "https://scontent.xx.fbcdn.net/hprofile-xft1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=c57b65ac154124f799ec0327e151c860&oe=5732750F",
         "is_tastemaker": true,
         "is_friend": false
       },
@@ -271,13 +193,14 @@ HTTP/1.1 200 OK
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
+Parameter            | Optional | More info
+-------------------- | -------- | ---------
 category_id          | no
 user                 | no       | author of the top 5
 _user_id             | no
-_name                | no
-_picture             | no       | url
+_first_name          | no
+_last_name           | no
+_photo_url           | yes       | url
 _is_tastemaker       | no
 _is_friend           | no
 last_activity_date   | no       
@@ -329,17 +252,12 @@ HTTP/1.1 200 OK
           "news": false
         }
       ]
-    },
-    {
-      "text": "What is your favorite Burger",
-      "action": "cincoapp://profile-detail/1"
-    },
+    }
     ...
   ]
 }
 ~~~
 
-#### Top5s
 Parameter            | Optional | More info
 -------------------- | -------- | ---------
 category_id          | no
@@ -350,12 +268,6 @@ _place_id            | no       |
 _title               | no       | place title
 _lat, _lon           | no       | location
 _news                | yes      | news for place
-
-#### Actions
-Parameter            | Optional | More info
--------------------- | -------- | ---------
-text                 | no
-action               | yes      | url scheme for action   
 
 
 
@@ -370,9 +282,9 @@ Required authentication. Enables pagination.
 GET /top5s/friends?category_id=1 HTTP/1.1
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | no | 
+Parameter   | Length | Optional | More info
+----------- | -------| -------- | ---------
+category_id |        | no       | 
 
 ### Response
 
@@ -387,9 +299,10 @@ HTTP/1.1 200 OK
     {
       "category_id": 1,
       "user": {
-        "user_id": 1,
-        "name": "Jan Zimandl",
-        "picture": "http://image.jpg",
+        "user_id": 16,
+        "first_name": "Jenda",
+        "last_name": "Zimandl",
+        "photo_url": "https://scontent.xx.fbcdn.net/hprofile-xft1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=c57b65ac154124f799ec0327e151c860&oe=5732750F",
         "is_tastemaker": false,
         "is_friend": true
       },
@@ -421,8 +334,9 @@ Parameter | Optional | More info
 category_id          | no
 user                 | no       | author of the top 5
 _user_id             | no
-_name                | no
-_picture             | no       | url
+_first_name          | no
+_last_name           | no
+_photo_url           | yes       | url
 _is_tastemaker       | no
 _is_friend           | no
 last_activity_date   | no       
@@ -444,9 +358,9 @@ Required authentication. Enables pagination.
 GET /top5s/friends/recent?category_id=1 HTTP/1.1
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | yes      | category filter - return all if null
+Parameter   | Length | Optional | More info
+----------- | ------ | -------- | ---------
+category_id |        | yes      | category filter - return all if null
 
 ### Response
 
@@ -461,9 +375,10 @@ HTTP/1.1 200 OK
     {
       "category_id": 1,
       "user": {
-        "user_id": 1,
-        "name": "Jan Zimandl",
-        "picture": "http://image.jpg",
+        "user_id": 16,
+        "first_name": "Jenda",
+        "last_name": "Zimandl",
+        "photo_url": "https://scontent.xx.fbcdn.net/hprofile-xft1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=c57b65ac154124f799ec0327e151c860&oe=5732750F",
         "is_tastemaker": false,
         "is_friend": true
       },
@@ -495,8 +410,9 @@ Parameter | Optional | More info
 category_id          | no
 user                 | no       | author of the top 5
 _user_id             | no
-_name                | no
-_picture             | no       | url
+_first_name          | no
+_last_name           | no
+_photo_url           | yes       | url
 _is_tastemaker       | no
 _is_friend           | no
 last_activity_date   | no       
@@ -506,113 +422,6 @@ _title               | no       | place title
 _lat, _lon           | no       | location
 _news                | yes      | news for place
 
-
-
-
-
-<!--- 
-
-## Add Place to Top5
-
-Required authentication.
-
-### Request
-
-~~~HTTP
-POST /top5s/1/places HTTP/1.1
-Content-Type: application/json
-~~~
-
-~~~JSON
-{
-  "place_id": 1
-}
-~~~
-
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-top5_id    |               | no
-place_id   |               | no
-
-### Response
-
-~~~HTTP
-HTTP/1.1 200 OK
-~~~
-
-~~~JSON
-{
-  "success": true
-}
-~~~
-
-
-
-## Move Place in Top5
-
-Required authentication.
-
-### Request
-
-~~~HTTP
-PUT /top5s/1/places/1 HTTP/1.1
-Content-Type: application/json
-~~~
-
-~~~JSON
-{
-  "position": 1
-}
-~~~
-
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-top5_id    |               | no
-place_id   |               | no
-position   |               | no
-
-### Response
-
-~~~HTTP
-HTTP/1.1 200 OK
-~~~
-
-~~~JSON
-{
-  "success": true
-}
-~~~
-
-
-
-## Remove Place from Top5
-
-Required authentication.
-
-### Request
-
-~~~HTTP
-DELETE /top5s/1/places/1 HTTP/1.1
-~~~
-
-Parameter  | Length        | Optional | More info
----------- | ------------- | -------- | ---------
-top5_id    |               | no
-place_id   |               | no
-
-### Response
-
-~~~HTTP
-HTTP/1.1 200 OK
-~~~
-
-~~~JSON
-{
-  "success": true
-}
-~~~
-
--->
 
 
 
@@ -638,11 +447,11 @@ Content-Type: application/json
 }
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | no | 
-place_id |  | no | optional if factual_id is set
-factual_id  |  | no | optional if place_id is set
+Parameter   | Length | Optional | More info
+----------- | ------ | -------- | ---------
+category_id |        | no       | 
+place_id    |        | yes      | factual_id or place_id must be set
+factual_id  |        | yes      | factual_id or place_id must be set
 
 ### Response
 
@@ -682,14 +491,14 @@ Content-Type: application/json
 }
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-category_id |  | no | 
-place1_id |  | yes | 
-place2_id |  | yes | 
-place3_id |  | yes | 
-place4_id |  | yes | 
-place5_id |  | yes | 
+Parameter   | Length | Optional | More info
+----------- | ------ | -------- | ---------
+category_id |        | no       | 
+place1_id   |        | yes      | 
+place2_id   |        | yes      | 
+place3_id   |        | yes      | 
+place4_id   |        | yes      | 
+place5_id   |        | yes      | 
 
 ### Response
 
@@ -714,10 +523,10 @@ Required authentication.
 DELETE /top5s/places?place_id=4&category_id=1000 HTTP/1.1
 ~~~
 
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-place_id |  | no | 
-category_id |  | no | 
+Parameter   | Length | Optional | More info
+----------- | ------ | -------- | ---------
+place_id    |        | no       | 
+category_id |        | no       | 
 
 ### Response
 
