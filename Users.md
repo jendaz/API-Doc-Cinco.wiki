@@ -1,15 +1,15 @@
 ## Content
 
-* [User Profile](#user-profile) - *GET /users/1* - **DONE**
-* [Get Users with Emails](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?emails=jan@cincoapp.com,...* - **DONE**
-* [Get Users with Facebook Ids](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?fb_ids=234632423,...* - **DONE**
-* [Get Users with Twitter Ids](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?tw_ids=123432,...* - **DONE**
-* [Cinco Cities](#cinco-cities) - *GET /users/cities* - **DONE**
-* [Top5s for User](#top5s-for-user) - *GET /users/1/top5s* - **DONE**
-* [User's Friends](#users-friends) - *GET /users/1/friends* - **DONE**
-* [Add Friendship](#add-friendship) - *POST /users/1/friendships* - **DONE**
-* [Add More Friendships](#add-more-friendships) - *POST /users/friendships* - **DONE**
-* [Remove Friendship](#remove-friendship) - *DELETE /users/1/friendships* - **DONE**
+* [User Profile](#user-profile) - *GET /users/1*
+* [Get Users with Emails](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?emails=jan@cincoapp.com,...*
+* [Get Users with Facebook Ids](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?fb_ids=234632423,...*
+* [Get Users with Twitter Ids](#get-users-with-emails-facebook-ids-twitter-ids) - *GET /users?tw_ids=123432,...*
+* [Cinco Cities](#cinco-cities) - *GET /users/cities*
+* [Top5s for User](#top5s-for-user) - *GET /users/1/top5s*
+* [User's Friends](#users-friends) - *GET /users/1/friends*
+* [Add Friendship](#add-friendship) - *POST /users/1/friendships*
+* [Add More Friendships](#add-more-friendships) - *POST /users/friendships*
+* [Remove Friendship](#remove-friendship) - *DELETE /users/1/friendships*
 
 
 ## User Profile
