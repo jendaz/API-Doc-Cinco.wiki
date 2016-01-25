@@ -1,8 +1,7 @@
 ## Content
 
-* [My Settings](#my-settings) - *GET /settings* - **DONE**
-* [Update Settings](#update-settings) - *PUT /settings* - **DONE**
-
+* [My Settings](#my-settings) - *GET /settings*
+* [Update Settings](#update-settings) - *PUT /settings*
 
 
 ## My Settings
