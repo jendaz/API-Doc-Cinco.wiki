@@ -2,8 +2,10 @@
 
 * [Get Place by ID](#get-place-by-id) - *GET /places/1* - **DONE**
 * [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=* - **DONE**
-* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends* - DONE without paging
+* [Top5Hottest](#top5hottest) - *GET /places/top5hottest* - **DONE**
+* [Search Predict](#search-predict) - *GET /places/search/predict?q=&lat=&lng=&category_ids=&locality=* - **DONE**
 * [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=* - **DONE**
+* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends* - DONE without paging
 * [Add High5](#add-high5) - *POST /places/1/high5s* - **DONE**
 * [Remove High5](#remove-high5) - *DELETE /places/1/high5s* - **DONE**
 
@@ -99,6 +101,8 @@ in_todo | no
 factual_filters | string json factual filter
 
 
+
+
 ## Get Place by Factual ID
 
 Required authentication.
@@ -191,6 +195,145 @@ factual_filters | string json factual filter
 
 
 
+
+
+
+## Search
+
+Required authentication. Enables pagination.
+
+### Request
+
+If gps is set, locality filter is ignored.
+
+~~~HTTP
+GET /places/search?q=pizza&lat=34.098117&lng=-118.32764&category_ids=1,2,3&locality=LA HTTP/1.1
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+q |  | yes      | search term - all places without term
+lat, lon |  | yes      | location latitude and longitude - search is ordered by distance
+category_ids |  | yes      | category filter - no filter without ids
+locality | | yes | = city
+province | | yes | = county or province
+state_code | | yes | 2 letters US state code
+
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true,
+  "total_count": 75,
+  "result": [
+    {
+      "factual_id": "09c85006-8236-4de5-867e-928fc51e7411",
+      "title": "Pitfire Pizza",
+      "address": "2018 Westwood Blvd\nLos Angeles, CA 90025",
+      "lat": 34.046531,
+      "lon": -118.433862,
+      "locality": "Los Angeles"
+    },
+    {
+      "factual_id": "3effec51-7fde-4f50-a253-0c6d6d66cd32",
+      "title": "Pizza Italia",
+      "address": "311 W 7th St\nLos Angeles, CA 90014",
+      "lat": 34.045586,
+      "lon": -118.253788,
+      "locality": "Los Angeles",
+      "place_id": 29,
+      "high5s": 0,
+      "tastemakers_lists": 2,
+      "friends_lists": 1
+    }, 
+    ...
+  ]
+}
+~~~
+
+Parameter | Optional | More info
+--------- | -------- | ---------
+factual_id | no
+title | no     
+address | no       | string address
+lat | no       | latitude
+lon | no       | longitude
+locality | no
+place_id | yes      | internal db id
+high5s | yes
+tastemakers_lists | yes
+friends_lists | yes
+
+
+
+
+
+
+
+## Search Predict
+
+Required authentication
+
+### Request
+
+If gps is set, locality filter is ignored.
+
+~~~HTTP
+GET /places/search?q=pizza&lat=34.098117&lng=-118.32764&category_ids=1,2,3&locality=LA HTTP/1.1
+~~~
+
+Parameter | Length | Optional | More info
+--------- | -------| -------- | ---------
+q |  | yes      | search term - all places without term
+lat, lon |  | yes      | location latitude and longitude - search is ordered by distance
+category_ids |  | yes      | category filter - no filter without ids
+locality | | yes | = city
+province | | yes | = county or province
+state_code | | yes | 2 letters US state code
+
+
+### Response
+
+~~~HTTP
+HTTP/1.1 200 OK
+~~~
+
+~~~JSON
+{
+  "success": true,
+  "total_count": 75,
+  "result": [
+    {
+      "title": "Pizza Buona"
+    }, 
+    ...
+  ]
+}
+~~~
+
+Parameter | Optional | More info
+--------- | -------- | ---------
+place_id | yes      | internal db id
+factual_id | no
+title | no     
+address | no       | string address
+lat | no       | latitude
+lon | no       | longitude
+high5s | yes
+tastemakers_lists | yes
+friends_lists | yes
+
+
+
+
+
+
+
 ## Get Friends for Place
 
 Required authentication. Enables pagination.
@@ -241,62 +384,6 @@ is_tastemaker | no |
 
 
 
-## Search
-
-Required authentication. Enables pagination.
-
-### Request
-
-~~~HTTP
-GET /places/search?q=pizza&lat=34.098117&lng=-118.32764&category_ids=1,2,3&locality=LA HTTP/1.1
-~~~
-
-Parameter | Length | Optional | More info
---------- | -------| -------- | ---------
-q |  | yes      | search term - all places without term
-lat, lon |  | yes      | location latitude and longitude - search is ordered by distance
-category_ids |  | yes      | category filter - no filter without ids
-locality | | yes | locality values: LA, NYC, PHL, NJ - filter is working if there is no lat & lon
-
-
-### Response
-
-~~~HTTP
-HTTP/1.1 200 OK
-~~~
-
-~~~JSON
-{
-  "success": true,
-  "total_count": 75,
-  "result": [
-    {
-      "palce_id": 1,
-      "factual_id": "0b891fda-074a-4d47-a021-e6fbec68207b",
-      "title": "Pizza Hut",
-      "address": "2724 Hyperion Ave",
-      "lat": 34.1073,
-      "lon": -118.271892,
-      "high5s": 44,
-      "tastemakers_lists": 23,
-      "friends_lists": 52
-    }, 
-    ...
-  ]
-}
-~~~
-
-Parameter | Optional | More info
---------- | -------- | ---------
-place_id | yes      | internal db id
-factual_id | no
-title | no     
-address | no       | string address
-lat | no       | latitude
-lon | no       | longitude
-high5s | yes
-tastemakers_lists | yes
-friends_lists | yes
 
 
 ## Add High5
