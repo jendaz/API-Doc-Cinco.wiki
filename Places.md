@@ -1,13 +1,13 @@
 ## Content
 
-* [Get Place by ID](#get-place-by-id) - *GET /places/1* - **DONE**
-* [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=* - **DONE**
-* [Top5Hottest](#top5hottest) - *GET /places/top5hottest* - **DONE**
-* [Search Predict](#search-predict) - *GET /places/search/predict?q=&lat=&lng=&category_ids=&locality=* - **DONE**
-* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=* - **DONE**
-* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends* - DONE without paging
-* [Add High5](#add-high5) - *POST /places/1/high5s* - **DONE**
-* [Remove High5](#remove-high5) - *DELETE /places/1/high5s* - **DONE**
+* [Get Place by ID](#get-place-by-id) - *GET /places/1*
+* [Get Place by Factual ID](#get-place-by-factual-id) - *GET /places?factual_id=*
+* [Top5Hottest](#top5hottest) - *GET /places/top5hottest*
+* [Search Predict](#search-predict) - *GET /places/search/predict?q=&lat=&lng=&category_ids=&locality=*
+* [Search](#search) - *GET /places/search?q=&lat=&lng=&category_ids=&locality=*
+* [Get Friends for Place](#get-friends-for-place) - *GET /places/4/friends*
+* [Add High5](#add-high5) - *POST /places/1/high5s*
+* [Remove High5](#remove-high5) - *DELETE /places/1/high5s*
 
 
 
