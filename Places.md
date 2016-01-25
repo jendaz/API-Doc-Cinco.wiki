@@ -36,15 +36,26 @@ HTTP/1.1 200 OK
     "place_id": 3,
     "factual_id": "41fda753-bbab-4003-92de-e2c1b402dda0",
     "title": "Pizza Next Door",
-    "address": "806 W 8th St",
+    "address": "806 W 8th St\nLos Angeles, CA 90017",
     "lat": 34.047447,
     "lon": -118.260408,
+    "locality": "Los Angeles",
     "phone": "(213) 622-6595",
     "email": null,
     "web": "http://www.pizzanextdoor.com",
     "opening_hours": [
       "Mon-Fri 10:00 AM-9:00 PM",
       "Sat 11:00 AM-9:00 PM"
+    ],
+    "opening_hours2": [
+      {
+        "day": "Mon-Fri",
+        "time": "10:00AM - 9:00PM"
+      },
+      {
+        "day": "Sat",
+        "time": "11:00AM - 9:00PM"
+      }
     ],
     "trending": 0,
     "top5_adding": 0,
@@ -54,7 +65,8 @@ HTTP/1.1 200 OK
     "high5s": 0,
     "tastemakers_lists": 0,
     "is_high5d": false,
-    "in_todo": true
+    "in_todo": true,
+    "factual_filters": "{\"category_ids\":[363],\"cuisine\":[\"Pizza\",\"American\",\"Kosher\",\"Cafe\",\"Italian\"],\"kids_goodfor\":true,\"meal_dinner\":true,\"meal_lunch\":true}"
   }
 }
 ~~~
@@ -67,10 +79,14 @@ title | no
 address | no       | string address
 lat | no       | latitude
 lon | no       | longitude
+locality | no
 phone | yes
 email | yes
 web | yes
 opening_hours | yes | array of strings
+opening_hours2 | yes | array of structured strings
+_day | no
+_time | no
 trending | no | -1 = decline, 0 = steady, 1 = growth
 top5_adding | no
 top5_removing | no
@@ -80,6 +96,7 @@ high5s | no
 tastemakers_lists | no | number of tastemakers who has this place in their top5
 is_high5d | no
 in_todo | no
+factual_filters | string json factual filter
 
 
 ## Get Place by Factual ID
@@ -109,15 +126,26 @@ HTTP/1.1 200 OK
     "place_id": 3,
     "factual_id": "41fda753-bbab-4003-92de-e2c1b402dda0",
     "title": "Pizza Next Door",
-    "address": "806 W 8th St",
+    "address": "806 W 8th St\nLos Angeles, CA 90017",
     "lat": 34.047447,
     "lon": -118.260408,
+    "locality": "Los Angeles",
     "phone": "(213) 622-6595",
     "email": null,
     "web": "http://www.pizzanextdoor.com",
     "opening_hours": [
       "Mon-Fri 10:00 AM-9:00 PM",
       "Sat 11:00 AM-9:00 PM"
+    ],
+    "opening_hours2": [
+      {
+        "day": "Mon-Fri",
+        "time": "10:00AM - 9:00PM"
+      },
+      {
+        "day": "Sat",
+        "time": "11:00AM - 9:00PM"
+      }
     ],
     "trending": 0,
     "top5_adding": 0,
@@ -127,7 +155,8 @@ HTTP/1.1 200 OK
     "high5s": 0,
     "tastemakers_lists": 0,
     "is_high5d": false,
-    "in_todo": true
+    "in_todo": true,
+    "factual_filters": "{\"category_ids\":[363],\"cuisine\":[\"Pizza\",\"American\",\"Kosher\",\"Cafe\",\"Italian\"],\"kids_goodfor\":true,\"meal_dinner\":true,\"meal_lunch\":true}"
   }
 }
 ~~~
@@ -140,11 +169,15 @@ title | no
 address | no       | string address
 lat | no       | latitude
 lon | no       | longitude
+locality | no
 phone | yes
 email | yes
 web | yes
 opening_hours | yes | array of strings
-trending | no
+opening_hours2 | yes | array of structured strings
+_day | no
+_time | no
+trending | no | -1 = decline, 0 = steady, 1 = growth
 top5_adding | no
 top5_removing | no
 todo_adding | no
@@ -153,6 +186,7 @@ high5s | no
 tastemakers_lists | no | number of tastemakers who has this place in their top5
 is_high5d | no
 in_todo | no
+factual_filters | string json factual filter
 
 
 
