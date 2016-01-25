@@ -34,13 +34,24 @@ HTTP/1.1 200 OK
     "email": "j.zimandl@email.cz",
     "first_name": "Jenda",
     "last_name": "Zimandl",
-    "photo_url": "https://fbcdn-profile-a.akamaihd.net/hprofile-ak-xpa1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=7245129fb32f031d584201550dbae7ce&oe=561D9A0F&__gda__=1444685726_5ec7160787a0cc26ff657bc1ae153fa1",
-    "location_name": "Vlasim, Czech Republic",
-    "is_tastemaker": false,
+    "photo_url": "https://scontent.xx.fbcdn.net/hprofile-xft1/v/t1.0-1/p200x200/10478732_10202373702691704_1664910723578270453_n.jpg?oh=c57b65ac154124f799ec0327e151c860&oe=5732750F",
+    "location_name": "Beverly Hills, Los Angeles, CA",
+    "locality": {
+      "postal_code": "90210",
+      "locality": "Beverly Hills",
+      "province": "Los Angeles",
+      "state": "California",
+      "state_code": "CA",
+      "text": "Beverly Hills, Los Angeles, CA"
+    },
+    "is_tastemaker": true,
+    "score": 110,
+    "facebook_name": "Jenda",
+    "twitter_name": "jendaz87",
+    "signup_type": "Facebook",
     "is_friend": false,
-    "score": 0,
-    "friends": 1,
-    "lists": 1
+    "friends": 10,
+    "lists": 14
   }
 }
 ~~~
@@ -51,11 +62,21 @@ user_id | no
 email | no
 first_name | no     
 last_name | no 
-photo_url | no
-location_name | no
+photo_url | yes
+location_name | yes
+locality | yes
+_posta_code | no
+_locality | no
+_province | no
+_state | no
+_state_code | no
+_text | no
 is_tastemaker | no
-is_friend | no
 score | no
+facebook_name | yes
+twitter_name | yes
+signup_type | no
+is_friend | no
 friends | no
 lists | no
 
