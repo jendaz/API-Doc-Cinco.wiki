@@ -36,52 +36,68 @@ HTTP/1.1 200 OK
   "success": true,
   "result": {
     "user_id": 1,
-    "access_token": "NFSAjOHIgqvMAkRIwjQKk2Dp",
+    "email": "user@email.com",
+    "first_name": "First",
+    "last_name": "Last",
     "photo_url": "http://image.jpg",
-    "first_name": "Jan",
-    "last_name": "Zimandl",
-    "just_created": true
+    "location_name": "Location, CA",
+    "is_tastemaker": false,
+    "score": 0,
+    "facebook_name": "Name",
+    "twitter_name": null,
+    "signup_type": "Facebook",
+    "just_created": true,
+    "access_token": "NFSAjOHIgqvMAkRIwjQKk2Dp"
   }
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
+Parameter            | Optional | More info
+-------------------- | -------- | ---------
 user_id              | no       |
-access_token         | no       |
-photo_url            | no       | 
+email                | no       |
 first_name           | no       | 
 last_name            | no       | 
-just_created         | yes      | 
-
+photo_url            | no       | 
+location_name        | yes      | 
+is_tastemaker        | no       | 
+score                | no       | 
+facebook_name        | yes      | 
+twitter_name         | no       | 
+signup_type          | no       | 
+just_created         | no       | 
+access_token         | no       |
 ### Errors
 
 Name                       | Description
 -------------------------- | -----------
-InvalidFacebookAccessToken | Invalid facebook access token.
+FacebookUnauthorized | Invalid facebook access token.
+FacebookAccountAlreadyUsed | Another user is using this FB account for signup
 
 
 
 
 
-## Facebook Sign Up
+## Twitter Sign Up
 
 ### Request
 
 ~~~HTTP
-POST /signup/facebook HTTP/1.1
+POST /signup/twitter HTTP/1.1
 Content-Type: application/json
 ~~~
 
 ~~~JSON
 {
-  "facebook_token": "sadkjfhaskdzjfiasz"
+  "twitter_token": "sadkjfhaskdzjfiasz",
+  "twitter_token_secret": "dfhtyjdhsgdfjgd"
 }
 ~~~
 
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
-facebook_token |  | no | fb access token
+twitter_token |  | no | tw access token
+twitter_token_secret | | no | tw token secret
 
 ### Response
 
@@ -94,29 +110,44 @@ HTTP/1.1 200 OK
   "success": true,
   "result": {
     "user_id": 1,
-    "access_token": "NFSAjOHIgqvMAkRIwjQKk2Dp",
+    "email": "user@email.com",
+    "first_name": "First",
+    "last_name": "Last",
     "photo_url": "http://image.jpg",
-    "first_name": "Jan",
-    "last_name": "Zimandl",
-    "just_created": true
+    "location_name": "Location, CA",
+    "is_tastemaker": false,
+    "score": 0,
+    "facebook_name": null,
+    "twitter_name": "Name",
+    "signup_type": "Twitter",
+    "just_created": true,
+    "access_token": "NFSAjOHIgqvMAkRIwjQKk2Dp"
   }
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
+Parameter            | Optional | More info
+-------------------- | -------- | ---------
 user_id              | no       |
-access_token         | no       |
-photo_url            | no       | 
+email                | no       |
 first_name           | no       | 
 last_name            | no       | 
-just_created         | yes      | 
+photo_url            | no       | 
+location_name        | yes      | 
+is_tastemaker        | no       | 
+score                | no       | 
+facebook_name        | yes      | 
+twitter_name         | no       | 
+signup_type          | no       | 
+just_created         | no       | 
+access_token         | no       |
 
 ### Errors
 
 Name                       | Description
 -------------------------- | -----------
-InvalidFacebookAccessToken | Invalid facebook access token.
+TwitterUnauthorized | Invalid Twitter access tokens.
+TwitterAccountAlreadyUsed | Another user is using this TW account for signup
 
 
 
@@ -134,7 +165,7 @@ Content-Type: application/json
 
 ~~~JSON
 {
-  "email": "sadkjfhaskdzjfiasz",
+  "email": "user@email.com",
   "password": "fsdxgsdfadg",
   "first_name": "First",
   "last_name": "Last"
@@ -160,8 +191,8 @@ HTTP/1.1 200 OK
   "result": {
     "user_id": 1,
     "email": "user@email.com",
-    "first_name": "Jan",
-    "last_name": "Zimandl",
+    "first_name": "First",
+    "last_name": "Last",
     "photo_url": "http://image.jpg",
     "location_name": "Location, CA",
     "is_tastemaker": false,
@@ -182,11 +213,11 @@ email                | no       |
 first_name           | no       | 
 last_name            | no       | 
 photo_url            | no       | 
-location_name        | no       | 
+location_name        | yes      | 
 is_tastemaker        | no       | 
 score                | no       | 
-facebook_name        | no       | 
-twitter_name         | no       | 
+facebook_name        | yes      | 
+twitter_name         | yes      | 
 signup_type          | no       | 
 just_created         | no       | 
 access_token         | no       |
