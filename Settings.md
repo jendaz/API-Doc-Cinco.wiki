@@ -36,8 +36,8 @@ HTTP/1.1 200 OK
 Parameter               | Optional | More info
 ----------------------- | -------- | ---------
 notify_friends_activity | no 
-notify_top5_updates     | no | not used yet
-notify_marketing        | no | not used yet
+notify_top5_updates     | no | not used
+notify_marketing        | no | not used
 autoshare_twitter       | no
 autoshare_facebook      | no | not used
 
@@ -70,10 +70,10 @@ Content-Type: application/json
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 notify_friends_activity |  | yes | 
-notify_top5_updates |  | yes | not used yet
-notify_marketing |  | yes | not used yet
+notify_top5_updates |  | yes | not used
+notify_marketing |  | yes | not used
 autoshare_twitter |  | yes | 
-autoshare_facebook |  | yes | not used yet
+autoshare_facebook |  | yes | not used
 
 ### Response
 
