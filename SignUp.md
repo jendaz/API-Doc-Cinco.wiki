@@ -1,8 +1,8 @@
 ## Content
 
-* [Facebook Sign Up](#facebook-sign-up) - *POST /signup/facebook* - **DONE**
-* [Twitter Sign Up](#twitter-sign-up) - *POST /signup/twitter* - **DONE**
-* [Email Sign Up](#email-sign-up) - *POST /signup/email* - **DONE**
+* [Facebook Sign Up](#facebook-sign-up) - *POST /signup/facebook*
+* [Twitter Sign Up](#twitter-sign-up) - *POST /signup/twitter*
+* [Email Sign Up](#email-sign-up) - *POST /signup/email*
 
 
 
