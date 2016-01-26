@@ -23,6 +23,7 @@ Content-Type: application/json
 
 ~~~HTTP
 HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
 ~~~
 
 ~~~JSON
