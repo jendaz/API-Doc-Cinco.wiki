@@ -4,9 +4,9 @@
 
 ## Content
 
-* [Email Login](#email-login) - *POST *
-* [Reset Password](#reset-password) - *POST *
-* [New Password](#new-password) - *POST *
+* [Email Login](#email-login) - *POST /login*
+* [Reset Password](#reset-password) - *POST /login/resetpassword*
+* [New Password](#new-password) - *POST /login/newpassword*
 
 
 
@@ -15,7 +15,7 @@
 ### Request
 
 ~~~HTTP
-POST  HTTP/1.1
+POST /login HTTP/1.1
 Content-Type: application/json
 ~~~
 
@@ -76,12 +76,21 @@ access_token         | no       |
 
 
 
+### Errors
+
+Name                       | Description
+-------------------------- | -----------
+LoginFailed | Login failed because any reason
+
+
+
+
 ## Reset Password
 
 ### Request
 
 ~~~HTTP
-POST  HTTP/1.1
+POST /login/resetpassword HTTP/1.1
 Content-Type: application/json
 ~~~
 
@@ -104,13 +113,16 @@ HTTP/1.1 200 OK
 ~~~JSON
 {
   "success": true,
-  "result": "/REQUEST RESULT/"
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
- |  | 
+
+### Errors
+
+Name                       | Description
+-------------------------- | -----------
+UserNotFound | User was not found
+
 
 
 
@@ -119,7 +131,7 @@ Parameter | Optional | More info
 ### Request
 
 ~~~HTTP
-POST  HTTP/1.1
+POST /login/newpassword HTTP/1.1
 Content-Type: application/json
 ~~~
 
@@ -133,7 +145,7 @@ Content-Type: application/json
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 new_password |  | no | 
-token |  | no | 
+token |  | no | token from email
 
 ### Response
 
@@ -144,14 +156,12 @@ HTTP/1.1 200 OK
 ~~~JSON
 {
   "success": true,
-  "result": "/REQUEST RESULT/"
 }
 ~~~
 
-Parameter | Optional | More info
---------- | -------- | ---------
- |  | 
 
+### Errors
 
-
-
+Name                       | Description
+-------------------------- | -----------
+NotFound | password reset request not found
