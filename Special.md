@@ -1,7 +1,10 @@
 ## Content
 
 * [Get data for the first adding](#get-data-for-the-first-adding) - *GET /first-adding*
-* [images](#images) - *GET /images/cat-img-bars.jpg*
+* [Images](#images) - *GET /images/cat-img-bars.jpg*
+* [About](#about) - *GET /about*
+* [Privacy Policy](#privacy-policy) - *GET /privacy*
+* [Terms of Service](#terms-of-service) - *GET /terms*
 
 
 
