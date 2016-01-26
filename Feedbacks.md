@@ -1,13 +1,15 @@
 ## Content
 
-* [Add Feedback](#add-feedback) - *POST /deleting-feedbacks* - **DONE**
+* [Add Feedback](#add-feedback) - *POST /deletion-feedbacks*
 
 
 #### Deleting Feedbacks Reasons
-* `UnhappyWithQuality` - Unhappy With The Quality
-* `UnhappyWithService` - Unhappy With The Service
-* `FoundBetter` - Found Something Better
-
+* `UnhappyWithFood` - Unhappy With Food
+* `UnhappyWithService` - Bad Service
+* `TooExpensive` - Too Expensive
+* `HardToGetTable` - To Hard To Get A Table
+* `HardToPark` - Parking Sucks
+* `Other`
 
 ## Add Feedback
 
@@ -15,14 +17,14 @@
 Required authentication.
 
 ~~~HTTP
-POST /deleting-feedbacks HTTP/1.1
+POST /deletion-feedbacks HTTP/1.1
 Content-Type: application/json
 ~~~
 
 ~~~JSON
 {
   "place_id": 1,
-  "top5_id": 1,
+  "category_id": 1,
   "reasons": "UnhappyWithQuality,UnhappyWithService",
   "note": "The place became awful"
 }
@@ -31,7 +33,7 @@ Content-Type: application/json
 Parameter | Length | Optional | More info
 --------- | -------| -------- | ---------
 place_id |  | no | 
-top5_id |  | no | 
+category_id |  | no | 
 reasons |  | no | [Deleting Feedbacks Reasons](#deleting-feedbacks-reasons) separated by commas
 note |  | yes | 
 
